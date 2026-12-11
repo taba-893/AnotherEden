@@ -357,3 +357,21 @@ summary { cursor: pointer; font-weight: 700; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- トップに戻るボタン ---------- */
+.back-row { margin: 0 0 18px; }
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid rgba(217, 180, 91, 0.75);
+  border-radius: 999px;
+  color: #fff8e7;
+  font-weight: 700;
+  text-decoration: none;
+  background: linear-gradient(135deg, #2d7a80, var(--teal) 55%, var(--night-2));
+  box-shadow: 0 7px 18px rgba(20, 85, 90, 0.32);
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+.back-button:hover { color: #fff; filter: brightness(1.12); transform: translateY(-1px); }
